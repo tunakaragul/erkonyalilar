@@ -1,0 +1,593 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erkonyalılar | Konya Etli Ekmek & Fırın Kebabı - Bostancı, Maltepe</title>
+<meta name="description" content="1988'den beri Konya etli ekmek, fırın kebabı ve yöresel lezzetler. Bostancı ve Maltepe şubeleri. Her gün 10:00 - 22:00.">
+<link rel="canonical" href="https://www.erkonyalilar.com.tr/">
+<meta name="theme-color" content="#0f9aa6">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Erkonyalılar | Konya Etli Ekmek & Fırın Kebabı">
+<meta property="og:description" content="1988'den beri Konya mutfağı. Bostancı ve Maltepe şubeleri.">
+<meta property="og:url" content="https://www.erkonyalilar.com.tr/">
+<meta property="og:image" content="https://www.erkonyalilar.com.tr/og-image.jpg">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0f9aa6;
+    --teal-dark:#0b6f79;
+    --cream:#f6efdc;
+    --mustard:#e8b02e;
+    --red:#c0392b;
+    --brown:#3b2a1e;
+    --bar-h:64px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:'DM Sans',Arial,sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
+  h1,h2,h3{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;line-height:1.1}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+  /* ÜST BİLGİ ŞERİDİ */
+  .topbar{background:var(--teal-dark);color:var(--cream);font-size:.85rem;font-weight:500}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+  .status{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+  .dot{width:10px;height:10px;border-radius:50%;background:#aaa}
+  .status.open .dot{background:#4cd964;box-shadow:0 0 0 4px rgba(76,217,100,.3)}
+  .status.closed .dot{background:var(--red)}
+  .topbar .phones{display:flex;gap:18px}
+  .topbar a{text-decoration:none;font-weight:700}
+  .topbar a:hover{color:var(--mustard)}
+
+  /* HEADER */
+  header{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:4px solid var(--teal)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;max-width:1100px;margin:0 auto;gap:8px}
+  .brand{text-decoration:none;color:var(--teal);display:flex;align-items:center;gap:10px}
+  .brand img{height:48px;display:none}
+  .brand .txt{display:flex;flex-direction:column;line-height:1}
+  .brand strong{font-family:'Alfa Slab One',serif;font-size:1.5rem}
+  .brand small{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:3px;color:var(--teal-dark)}
+  .menu-links{display:flex;gap:22px;list-style:none;align-items:center}
+  .menu-links a{text-decoration:none;font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:.06em}
+  .menu-links a:hover{color:var(--teal)}
+  .menu-links .call{background:var(--red);color:var(--cream);padding:8px 16px;border-radius:50px;border:2px solid var(--brown)}
+  .menu-links .call:hover{color:var(--cream);background:var(--brown)}
+
+  /* HAMBURGER */
+  .burger{display:none;width:46px;height:46px;background:var(--teal);border:3px solid var(--brown);border-radius:12px;cursor:pointer;position:relative;box-shadow:3px 3px 0 var(--brown)}
+  .burger span,.burger span::before,.burger span::after{position:absolute;left:50%;width:22px;height:3px;background:var(--cream);border-radius:3px;transition:.25s;transform:translateX(-50%)}
+  .burger span{top:50%;margin-top:-1.5px}
+  .burger span::before{content:"";top:-7px}
+  .burger span::after{content:"";top:7px}
+  .burger[aria-expanded="true"] span{background:transparent}
+  .burger[aria-expanded="true"] span::before{top:0;transform:translateX(-50%) rotate(45deg)}
+  .burger[aria-expanded="true"] span::after{top:0;transform:translateX(-50%) rotate(-45deg)}
+
+  /* HERO */
+  .hero{background:var(--teal);color:var(--cream);padding:70px 0 90px;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,7vw,5rem);color:var(--mustard);text-shadow:4px 4px 0 var(--teal-dark)}
+  .hero p{margin:20px 0 26px;font-size:1.15rem;max-width:520px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:var(--mustard);color:var(--brown);font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.05em;border:3px solid var(--brown);border-radius:50px;box-shadow:4px 4px 0 var(--brown);transition:.15s;font-size:.95rem}
+  .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--brown)}
+  .btn.alt{background:var(--cream)}
+  .btn.red{background:var(--red);color:var(--cream)}
+  .btn.wa{background:#25d366}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-phones{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .hero-phones a{background:rgba(0,0,0,.2);padding:10px 16px;border-radius:12px;text-decoration:none;font-size:.9rem;border:2px solid rgba(255,255,255,.35)}
+  .hero-phones a:hover{background:rgba(0,0,0,.35)}
+  .hero-phones b{display:block;font-size:1.05rem;color:var(--mustard)}
+  .badge{width:260px;height:260px;border-radius:50%;background:var(--cream);color:var(--red);border:6px dashed var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:'Alfa Slab One',serif;transform:rotate(-8deg);margin:auto;font-size:1.3rem}
+  .badge b{font-size:3.4rem;line-height:1}
+  .wave{position:absolute;bottom:-1px;left:0;width:100%;height:40px;background:radial-gradient(circle at 20px -5px,transparent 20px,var(--cream) 21px) repeat-x;background-size:40px 40px}
+
+  .ticker{background:var(--red);color:var(--cream);overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+  .ticker span{display:inline-block;padding-left:100%;animation:run 25s linear infinite}
+  @keyframes run{to{transform:translateX(-100%)}}
+
+  section{padding:80px 0}
+  .title{font-size:clamp(2rem,5vw,3.2rem);color:var(--teal-dark);margin-bottom:12px}
+  .kicker{display:inline-block;background:var(--mustard);padding:4px 14px;font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.1em;transform:rotate(-2deg);margin-bottom:14px;border:2px solid var(--brown)}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  .photo{aspect-ratio:1/1;background:var(--mustard);border:4px solid var(--brown);border-radius:12px;box-shadow:10px 10px 0 var(--teal);display:flex;align-items:center;justify-content:center;font-size:8rem;transform:rotate(2deg)}
+  .stats{display:flex;gap:24px;margin-top:24px;flex-wrap:wrap}
+  .stats div{font-size:.9rem}.stats strong{display:block;font-family:'Alfa Slab One',serif;font-size:2rem;color:var(--red)}
+
+  /* MENÜ (sekmeli) */
+  .menu{background:var(--mustard);border-top:4px solid var(--brown);border-bottom:4px solid var(--brown)}
+  .menu .title{color:var(--brown)}
+  .tabs{display:flex;gap:10px;overflow-x:auto;padding:6px 4px 14px;margin-top:20px;scrollbar-width:thin}
+  .tab{flex:0 0 auto;font:inherit;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.85rem;padding:10px 18px;background:var(--cream);color:var(--brown);border:3px solid var(--brown);border-radius:50px;cursor:pointer;box-shadow:3px 3px 0 var(--brown);transition:.15s}
+  .tab:hover{transform:translate(1px,1px)}
+  .tab[aria-selected="true"]{background:var(--teal-dark);color:var(--cream)}
+  .panel{background:var(--cream);border:3px solid var(--brown);border-radius:14px;padding:26px;box-shadow:8px 8px 0 var(--teal-dark);margin-top:10px}
+  .panel h3{color:var(--teal-dark);font-size:1.6rem;margin-bottom:6px}
+  .panel .note{font-size:.9rem;opacity:.8;margin-bottom:14px}
+  .items{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:36px}
+  .items li{padding:10px 0;border-bottom:1px dotted var(--brown)}
+  .items b{display:block}
+  .items small{display:block;font-size:.82rem;opacity:.75}
+  .js .panel{display:none}
+  .js .panel.active{display:block}
+  .menu-cta{margin-top:34px;text-align:center}
+
+  .local{background:var(--teal-dark);color:var(--cream);text-align:center}
+  .local .title{color:var(--mustard)}
+  .local p{max-width:700px;margin:0 auto 30px}
+  .tags{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .tags span{border:2px solid var(--mustard);padding:8px 18px;border-radius:50px;font-weight:700}
+
+  /* GALERİ: büyük yuvarlak köşeli foto + kare göstergeler */
+  .gal{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+  .carousel{outline-offset:8px}
+  .slides{position:relative;aspect-ratio:1/1;border-radius:28px;overflow:hidden;border:3px solid var(--brown);box-shadow:10px 10px 0 var(--teal);background:var(--mustard);touch-action:pan-y}
+  .slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;display:flex;align-items:center;justify-content:center;margin:0}
+  .slide.active{opacity:1}
+  .slide img{width:100%;height:100%;object-fit:cover;display:block}
+  .slide .ph{font-size:7rem;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+  .slide:nth-child(1) .ph{background:var(--mustard)}
+  .slide:nth-child(2) .ph{background:var(--red)}
+  .slide:nth-child(3) .ph{background:var(--teal)}
+  .slide:nth-child(4) .ph{background:#d9c9a0}
+  .slide:nth-child(5) .ph{background:var(--teal-dark)}
+  .slide:nth-child(6) .ph{background:var(--brown)}
+  .squares{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+  .sq{width:30px;height:30px;border:2px solid var(--teal-dark);border-radius:7px;background:transparent;cursor:pointer;transition:.2s}
+  .sq:hover{background:rgba(11,111,121,.2)}
+  .sq[aria-selected="true"]{background:var(--teal-dark)}
+  .gal-info .count{font-family:'Alfa Slab One',serif;color:var(--red);font-size:1.1rem;margin:18px 0 6px}
+  .gal-info .cap{font-size:1.25rem;font-weight:500;min-height:3.6em;max-width:420px}
+  .arrows{display:flex;gap:12px;margin-top:20px}
+  .arrow{width:54px;height:54px;border-radius:50%;border:3px solid var(--brown);background:var(--mustard);color:var(--brown);font-size:1.4rem;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 var(--brown);transition:.15s}
+  .arrow:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--brown)}
+
+  .contact{background:var(--brown);color:var(--cream)}
+  .contact .title{color:var(--mustard)}
+  .branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin:30px 0}
+  .branch{border:3px solid var(--teal);border-radius:14px;padding:24px;background:rgba(255,255,255,.04)}
+  .branch h3{color:#4fd1dc;margin-bottom:8px}
+  .branch .tel{display:block;font-family:'Alfa Slab One',serif;font-size:1.5rem;color:var(--mustard);text-decoration:none;margin:10px 0 16px}
+  .branch .btn{font-size:.8rem;padding:10px 16px}
+  footer{background:#241911;color:#b9a98f;text-align:center;padding:24px;font-size:.85rem}
+
+  .mobile-bar{display:none}
+  .reveal{opacity:0;transform:translateY(24px);transition:.6s ease}
+  .reveal.show{opacity:1;transform:none}
+
+  @media(max-width:860px){
+    .topbar .phones{display:none}
+    .topbar .wrap{justify-content:center}
+    .burger{display:block}
+    .menu-links{position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;border-bottom:4px solid var(--teal);max-height:0;overflow:hidden;transition:max-height .35s ease}
+    .menu-links.open{max-height:480px}
+    .menu-links li a{display:block;padding:16px 24px;border-top:1px solid rgba(59,42,30,.15);font-size:1rem}
+    .menu-links .call{margin:12px 24px;text-align:center;border-radius:50px}
+    .hero .wrap,.about,.gal{grid-template-columns:1fr}
+    .gal{gap:36px}
+    .hero{padding:50px 0 80px}
+    .badge{width:180px;height:180px;font-size:.95rem;order:-1}.badge b{font-size:2.4rem}
+    section{padding:60px 0}
+    .panel{padding:20px}
+    .slide .ph{font-size:5rem}
+    footer{padding-bottom:calc(24px + var(--bar-h))}
+    .mobile-bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;bottom:0;left:0;right:0;height:var(--bar-h);z-index:60;background:var(--brown);border-top:4px solid var(--mustard)}
+    .mobile-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--cream);text-decoration:none;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+    .mobile-bar a span{font-size:1.3rem;line-height:1}
+    .mobile-bar a:nth-child(1){background:var(--red)}
+    .mobile-bar a:nth-child(2){background:#1fa855}
+    .mobile-bar a:nth-child(3){background:var(--teal-dark)}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="status" id="status"><span class="dot"></span><span id="statusText">Çalışma saatleri: 10:00 - 22:00</span></span>
+    <span class="phones">
+      <a href="tel:+902164105020">📞 Bostancı: 0216 410 50 20</a>
+      <a href="tel:+902164426642">📞 Maltepe: 0216 442 66 42</a>
+    </span>
+  </div>
+</div>
+
+<header>
+  <nav>
+    <a class="brand" href="#top">
+      <img src="logo.png" alt="Erkonyalılar logo">
+      <span class="txt"><strong>ERKONYALILAR</strong><small>Yöresel Damak Tadınız</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="links"><span></span></button>
+    <ul class="menu-links" id="links">
+      <li><a href="#hakkimizda">Hakkımızda</a></li>
+      <li><a href="#menu">Menü</a></li>
+      <li><a href="#yoresel">Yöresel</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+      <li><a class="call" href="#iletisim">Hemen Ara</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Konya'nın Lezzeti, İstanbul'un Kalbinde.</h1>
+      <p>1988'den beri taş fırında etli ekmek, saatlerce pişen fırın kebabı ve Konya'dan gelen gerçek tatlar.</p>
+      <div class="btn-row">
+        <a class="btn red" href="tel:+902164105020">📞 Hemen Ara</a>
+        <a class="btn" href="#menu">Menüyü Gör</a>
+      </div>
+      <div class="hero-phones">
+        <a href="tel:+902164105020">Bostancı Şube<b>0216 410 50 20</b></a>
+        <a href="tel:+902164426642">Maltepe Şube<b>0216 442 66 42</b></a>
+      </div>
+    </div>
+    <div class="badge"><span>Konya Mutfağı</span><b>1988</b><span>'den beri</span></div>
+  </div>
+  <div class="wave"></div>
+</div>
+
+<div class="ticker"><span>★ Etli Ekmek ★ Fırın Kebabı ★ Bamya Çorbası ★ Mevlana Pide ★ Sac Arası ★ Fırın Sütlaç ★ Künefe ★ Ereğli'den gelen malzemeler ★</span></div>
+
+<section id="hakkimizda">
+  <div class="wrap about reveal">
+    <div>
+      <span class="kicker">Hikâyemiz</span>
+      <h2 class="title">Bir Konya geleneği, bir İstanbul sofrası.</h2>
+      <p>Selçuklu mutfağından süzülüp gelen tarifleri 1988'den beri aynı özenle hazırlıyoruz. Et, un, peynir, yoğurt ve tereyağı gibi temel malzemeleri doğrudan Konya Ereğli'den getiriyoruz. Çünkü doğru lezzet, doğru malzemeyle başlar.</p>
+      <div class="stats">
+        <div><strong>35+</strong>yıllık tecrübe</div>
+        <div><strong>8 saat</strong>fırında pişen kuzu</div>
+        <div><strong>2</strong>şube</div>
+      </div>
+    </div>
+    <div class="photo">🥘</div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap reveal">
+    <span class="kicker" style="background:var(--cream)">Menü</span>
+    <h2 class="title">Bugün ne yesek?</h2>
+
+    <div class="tabs" role="tablist" aria-label="Menü kategorileri">
+      <button class="tab" role="tab" aria-selected="true"  aria-controls="p-corba">Çorbalar</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-tas">Taş Fırın</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-kebap">Fırın Kebabı</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-ana">Ana Yemek</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-salata">Salatalar</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-tatli">Tatlılar</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-icecek">İçecekler</button>
+    </div>
+
+    <div class="panel active" id="p-corba" role="tabpanel">
+      <h3>🥣 Çorbalar</h3>
+      <p class="note">Tam ve az porsiyon seçenekleri mevcuttur.</p>
+      <ul class="items">
+        <li><b>Bamya Çorbası</b><small>Amasya'dan gelen çiçek bamya ve kuşbaşı et ile özel tarif</small></li>
+        <li><b>Ezogelin Çorbası</b></li>
+      </ul>
+    </div>
+
+    <div class="panel" id="p-tas" role="tabpanel">
+      <h3>🔥 Taş Fırın Ürünleri</h3>
+      <p class="note">Pideler ve etli ekmek taş fırında pişirilir.</p>
+      <ul class="items">
+        <li><b>Etli Ekmek</b><small>İnce hamur üzerine kıyma, sebze ve baharat</small></li>
+        <li><b>Yumurtalı Etli Ekmek</b></li>
+        <li><b>Kuşbaşılı Pide (Bıçak Arası)</b></li>
+        <li><b>Kuşbaşılı Mevlana Pide</b></li>
+        <li><b>Kıymalı Mevlana Pide</b></li>
+        <li><b>İri Kıymalı Mevlana Pide</b></li>
+        <li><b>Kavurmalı Pide</b></li>
+        <li><b>Kavurmalı Mevlana Pide</b></li>
+        <li><b>Peynirli Pide</b></li>
+        <li><b>Beyaz Peynirli Pide</b></li>
+        <li><b>Peynirli Sıkma</b></li>
+        <li><b>Tulum Peyniri Sıkma</b></li>
+        <li><b>Peynirli Sucuklu Pide</b></li>
+        <li><b>Peynirli Mantarlı Pide</b></li>
+        <li><b>Peynirli Sebzeli Pide</b></li>
+        <li><b>Pastırmalı Pide</b></li>
+        <li><b>Pastırmalı Kaşarlı Pide</b></li>
+      </ul>
+    </div>
+
+    <div class="panel" id="p-kebap" role="tabpanel">
+      <h3>🍖 Konya Fırın Kebabı</h3>
+      <p class="note">Kuzular 8 saat fırında pişirilir. Domates, biber ve kuru soğanla servis edilir.</p>
+      <ul class="items">
+        <li><b>Fırın Kebabı Kuzu Tandır</b></li>
+        <li><b>Kuzu Tandır Kaburga</b></li>
+        <li><b>Kuzu Tandır İncik</b></li>
+        <li><b>Kuzu Tandır Boyun Gerdan</b></li>
+      </ul>
+    </div>
+
+    <div class="panel" id="p-ana" role="tabpanel">
+      <h3>🍳 Ana Yemekler</h3>
+      <ul class="items">
+        <li><b>Dana Saç Tava</b><small>Et ve sebzeler sac tavada yüksek ateşte pişirilir</small></li>
+      </ul>
+    </div>
+
+    <div class="panel" id="p-salata" role="tabpanel">
+      <h3>🥗 Salatalar</h3>
+      <ul class="items">
+        <li><b>Çoban Salata</b></li>
+        <li><b>Mevsim Salata</b></li>
+        <li><b>Yeşil Salata</b></li>
+        <li><b>Söğüş Salata</b></li>
+        <li><b>Ezme Salata</b></li>
+        <li><b>Gavurdağı Salatası</b></li>
+      </ul>
+    </div>
+
+    <div class="panel" id="p-tatli" role="tabpanel">
+      <h3>🍮 Tatlılar</h3>
+      <ul class="items">
+        <li><b>Kaymaklı Sac Arası</b></li>
+        <li><b>Fırın Sütlaç</b></li>
+        <li><b>Künefe</b></li>
+      </ul>
+    </div>
+
+    <div class="panel" id="p-icecek" role="tabpanel">
+      <h3>🥤 İçecekler</h3>
+      <ul class="items">
+        <li><b>Kola</b><small>Classic, Light, Zero</small></li>
+        <li><b>Fanta</b></li>
+        <li><b>Sprite</b></li>
+        <li><b>Cappy</b><small>Vişne, Şeftali, Portakal, Karışık</small></li>
+        <li><b>Fuse Tea</b><small>Şeftali</small></li>
+        <li><b>Ayran</b><small>Kapalı, açık, sürahi ve litrelik seçenekler</small></li>
+        <li><b>Şalgam Suyu</b></li>
+        <li><b>Maden Suyu</b></li>
+        <li><b>Su</b></li>
+      </ul>
+    </div>
+
+    <div class="menu-cta">
+      <a class="btn red" href="https://wa.me/905334401042?text=Merhaba%2C%20sipari%C5%9F%20vermek%20istiyorum.">💬 WhatsApp ile Sipariş / Rezervasyon</a>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="yoresel">
+  <div class="wrap reveal">
+    <span class="kicker">Yöresel Ürünler</span>
+    <h2 class="title">Doğrudan Ereğli'den.</h2>
+    <p>Mutfağımızda kullandığımız et, un, peynir, süzme yoğurt ve tereyağı Konya Ereğli'den gelir. Amasya'dan getirilen çiçek bamya da çorbamıza ayrı bir tat katar.</p>
+    <div class="tags"><span>Et</span><span>Un</span><span>Peynir</span><span>Süzme Yoğurt</span><span>Tereyağı</span><span>Amasya Bamyası</span></div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="wrap gal reveal">
+
+    <div class="carousel" id="carousel" role="group" aria-roledescription="galeri" aria-label="Sofradan kareler" tabindex="0">
+      <div class="slides" id="slides">
+        <!-- Her kareyi gerçek fotoğrafla değiştirmek için .ph div'ini silip yerine:
+             <img src="foto1.jpg" alt="Açıklama" loading="lazy"> yazın -->
+        <figure class="slide active" data-cap="Taş fırından yeni çıkmış etli ekmek."><div class="ph">🥖</div></figure>
+        <figure class="slide" data-cap="8 saat fırında pişen kuzu tandır."><div class="ph">🍖</div></figure>
+        <figure class="slide" data-cap="Amasya bamyasıyla hazırlanan bamya çorbası."><div class="ph">🥣</div></figure>
+        <figure class="slide" data-cap="Sıcak sıcak tulum peyniri sıkma."><div class="ph">🧀</div></figure>
+        <figure class="slide" data-cap="Kaymaklı sac arası ile tatlı bir final."><div class="ph">🍮</div></figure>
+        <figure class="slide" data-cap="Sıcacık bir Konya sofrası, herkese yer var."><div class="ph">🍽</div></figure>
+      </div>
+      <div class="squares" id="squares" role="tablist" aria-label="Kare seçimi"></div>
+    </div>
+
+    <div class="gal-info">
+      <span class="kicker">Galeri</span>
+      <h2 class="title">Sofradan kareler.</h2>
+      <p class="count" id="count">01 / 06</p>
+      <p class="cap" id="cap" aria-live="off"></p>
+      <div class="arrows">
+        <button class="arrow" id="prev" aria-label="Önceki kare">←</button>
+        <button class="arrow" id="next" aria-label="Sonraki kare">→</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="iletisim">
+  <div class="wrap reveal">
+    <span class="kicker">İletişim</span>
+    <h2 class="title">Sofranız hazır.</h2>
+    <p>Her gün 10:00 – 22:00 arası açığız. Rezervasyon için aramanız yeterli.</p>
+    <div class="branches">
+      <div class="branch">
+        <h3>Bostancı Şube</h3>
+        <p>Vukela Cad. No:34, Bostancı / Kadıköy, İstanbul</p>
+        <a class="tel" href="tel:+902164105020">0216 410 50 20</a>
+        <div class="btn-row">
+          <a class="btn red" href="tel:+902164105020">📞 Ara</a>
+          <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Erkonyal%C4%B1lar+Bostanc%C4%B1+Vukela+Cad.+34+Kad%C4%B1k%C3%B6y">📍 Yol Tarifi</a>
+        </div>
+      </div>
+      <div class="branch">
+        <h3>Maltepe Şube</h3>
+        <p>İstiklal Cad. No:96, Maltepe, İstanbul</p>
+        <a class="tel" href="tel:+902164426642">0216 442 66 42</a>
+        <div class="btn-row">
+          <a class="btn red" href="tel:+902164426642">📞 Ara</a>
+          <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Erkonyal%C4%B1lar+Maltepe+%C4%B0stiklal+Cad.+96">📍 Yol Tarifi</a>
+        </div>
+      </div>
+    </div>
+    <div class="btn-row">
+      <a class="btn wa" href="https://wa.me/905334401042">💬 WhatsApp Hattı</a>
+      <a class="btn alt" href="mailto:info@erkonyalilar.com.tr">✉ E-posta Gönder</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Erkonyalılar Konya Mutfağı & Fırın Kebabı. Tüm hakları saklıdır.</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+902164105020"><span>📞</span>Ara</a>
+  <a href="https://wa.me/905334401042"><span>💬</span>WhatsApp</a>
+  <a href="#iletisim"><span>📍</span>Şubeler</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Restaurant",
+      "name":"Erkonyalılar Bostancı",
+      "url":"https://www.erkonyalilar.com.tr/",
+      "servesCuisine":"Konya Mutfağı",
+      "telephone":"+902164105020",
+      "email":"info@erkonyalilar.com.tr",
+      "foundingDate":"1988",
+      "address":{"@type":"PostalAddress","streetAddress":"Vukela Cad. No:34","addressLocality":"Kadıköy","addressRegion":"İstanbul","addressCountry":"TR"},
+      "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"22:00"}
+    },
+    {
+      "@type":"Restaurant",
+      "name":"Erkonyalılar Maltepe",
+      "url":"https://www.erkonyalilar.com.tr/",
+      "servesCuisine":"Konya Mutfağı",
+      "telephone":"+902164426642",
+      "address":{"@type":"PostalAddress","streetAddress":"İstiklal Cad. No:96","addressLocality":"Maltepe","addressRegion":"İstanbul","addressCountry":"TR"},
+      "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"22:00"}
+    }
+  ]
+}
+</script>
+
+<script>
+  // Hamburger menü
+  const burger = document.getElementById('burger');
+  const links = document.getElementById('links');
+  function closeMenu(){ links.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  burger.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+  // Açık / Kapalı göstergesi (İstanbul saati, 10:00-22:00)
+  (function(){
+    const hour = parseInt(new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hour12:false,timeZone:'Europe/Istanbul'}).format(new Date()),10) % 24;
+    const isOpen = hour >= 10 && hour < 22;
+    const el = document.getElementById('status');
+    el.classList.add(isOpen ? 'open' : 'closed');
+    document.getElementById('statusText').textContent = isOpen ? "Şu an açığız · 22:00'ye kadar" : "Şu an kapalı · 10:00'da açılıyoruz";
+  })();
+
+  // Menü sekmeleri
+  (function(){
+    document.documentElement.classList.add('js');
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.panel');
+    function select(tab){
+      tabs.forEach(t => t.setAttribute('aria-selected', t === tab));
+      panels.forEach(p => p.classList.toggle('active', p.id === tab.getAttribute('aria-controls')));
+    }
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); const n = tabs[(i+1) % tabs.length]; n.focus(); select(n); }
+        if (e.key === 'ArrowLeft')  { e.preventDefault(); const p = tabs[(i-1+tabs.length) % tabs.length]; p.focus(); select(p); }
+      });
+    });
+  })();
+
+  // Galeri (slider)
+  (function(){
+    const root = document.getElementById('carousel');
+    const slides = [...document.querySelectorAll('#slides .slide')];
+    const squaresBox = document.getElementById('squares');
+    const capEl = document.getElementById('cap');
+    const countEl = document.getElementById('count');
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pad = n => String(n).padStart(2,'0');
+    let idx = 0, timer = null;
+
+    // Kare göstergeleri
+    const squares = slides.map((_, i) => {
+      const b = document.createElement('button');
+      b.className = 'sq';
+      b.setAttribute('role','tab');
+      b.setAttribute('aria-label', 'Kare ' + (i+1));
+      b.addEventListener('click', () => { go(i); restart(); });
+      squaresBox.appendChild(b);
+      return b;
+    });
+
+    function go(i){
+      idx = (i + slides.length) % slides.length;
+      slides.forEach((s, n) => {
+        s.classList.toggle('active', n === idx);
+        s.setAttribute('aria-hidden', n === idx ? 'false' : 'true');
+      });
+      squares.forEach((b, n) => b.setAttribute('aria-selected', n === idx));
+      capEl.textContent = slides[idx].dataset.cap;
+      countEl.textContent = pad(idx+1) + ' / ' + pad(slides.length);
+    }
+
+    function start(){ if (!reduce && !timer) { timer = setInterval(() => go(idx+1), 5000); capEl.setAttribute('aria-live','off'); } }
+    function stop(){ clearInterval(timer); timer = null; capEl.setAttribute('aria-live','polite'); }
+    function restart(){ stop(); start(); }
+
+    document.getElementById('next').addEventListener('click', () => { go(idx+1); restart(); });
+    document.getElementById('prev').addEventListener('click', () => { go(idx-1); restart(); });
+
+    // Klavye
+    root.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { go(idx+1); restart(); }
+      if (e.key === 'ArrowLeft')  { go(idx-1); restart(); }
+    });
+
+    // Fare/odak: durdur
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+
+    // Dokunmatik kaydırma
+    let x0 = null;
+    root.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive:true});
+    root.addEventListener('touchend', e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) { go(dx < 0 ? idx+1 : idx-1); restart(); }
+      x0 = null;
+    });
+
+    // Sekme arka plandayken durdur
+    document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+
+    go(0);
+    start();
+  })();
+
+  // Kaydırınca beliren animasyon
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
